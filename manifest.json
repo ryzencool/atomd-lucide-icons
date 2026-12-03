@@ -1,0 +1,18 @@
+{
+  "id": "lucide-icons",
+  "name": "Lucide Icons",
+  "version": "1.0.0",
+  "minAtomdVersion": "1.2.0",
+  "description": "The original Atomd Lucide-based icons.",
+  "author": "Atomd contributors",
+  "api": 1,
+  "contributes": {
+    "iconPacks": [
+      {
+        "id": "lucide",
+        "name": "Lucide",
+        "path": "icons"
+      }
+    ]
+  }
+}
