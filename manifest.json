@@ -1,7 +1,7 @@
 {
   "id": "lucide-icons",
   "name": "Lucide Icons",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minAtomdVersion": "1.2.0",
   "description": "The original Atomd Lucide-based icons.",
   "author": "Atomd contributors",
@@ -14,5 +14,6 @@
         "path": "icons"
       }
     ]
-  }
+  },
+  "repo": "ryzencool/atomd-lucide-icons"
 }

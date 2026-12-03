@@ -1,0 +1,10 @@
+{
+  "name": "Lucide Icons",
+  "id": "dev.atomd.plugin.lucide-icons",
+  "version": "1.0.1",
+  "build": 2,
+  "entry": "App.tsx",
+  "capabilities": {
+    "host": []
+  }
+}
