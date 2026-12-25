@@ -5,13 +5,14 @@
     "zh-CN": "Lucide 图标",
     "zh-TW": "Lucide 圖示"
   },
-  "version": "1.0.1",
+  "version": "1.1.0",
   "minAtomdVersion": "1.4.0",
   "description": {
     "en": "The original Atomd Lucide-based icons.",
     "zh-CN": "atomd 最初的图标，基于 Lucide。",
     "zh-TW": "atomd 最初的圖示，基於 Lucide。"
   },
+  "icon": "icon.svg",
   "author": "Atomd contributors",
   "api": 1,
   "contributes": {
